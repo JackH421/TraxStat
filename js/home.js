@@ -40,6 +40,61 @@ const HOMEPAGE_FEATURED = null;
 const HOMEPAGE_ARTICLES = [
   {
     id: 'a1',
+    series: 'f1',
+    headline: 'Alex Albon \'signs lifetime contract\' that earns acclaim from multiple F1 drivers',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/alex-albon-ties-the-knot-with-longtime-partner',
+    publishedAt: '2026-12-02T06:20:00.000Z',
+    excerpt: 'Alex Albon has tied the knot with his long-term partner.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Albon/XPB_1454992_HiRes.jpg?v=1796145886&width=1800&height=945&quality=75&crop=5775%2C3032%2C0%2C409',
+    imageCredit: 'Albon Lily'
+  },
+  {
+    id: 'a2',
+    series: 'f1',
+    headline: 'Cadillac given key headstart for first F1 engine',
+    source: 'The Race',
+    url: 'https://www.the-race.com/formula-1/why-cadillac-has-key-head-start-for-its-first-f1-engine/',
+    publishedAt: '2026-12-02T08:32:37.000Z',
+    excerpt: 'Cadillac will get an important headstart on its first F1 engine',
+    imageUrl: 'https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/12/XPB_1457644_HiRes.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a3',
+    series: 'f1',
+    headline: 'Max Verstappen set to make 24 Hours of Daytona debut - report',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/max-verstappen-to-make-his-debut-at-the-24-hours-of-daytona',
+    publishedAt: '2026-12-02T05:30:00.000Z',
+    excerpt: 'Max Verstappen is set to be on the starting grid at the end of January for the famous 24 Hours of Daytona.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Verstappen/GT3/SI202610180081.jpg?v=1792489411&width=1800&height=945&quality=75&crop=3839%2C2015%2C0%2C70',
+    imageCredit: 'Verstappen Portimao'
+  },
+  {
+    id: 'a4',
+    series: 'nascar',
+    headline: 'NASCAR talks future in Brazil, possible tournament for international champions',
+    source: 'Motorsport.com NASCAR',
+    url: 'https://www.motorsport.com/nascar-cup/news/nascar-brazil-future-adam-layton/10879542/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-NASCAR-CUP&utm_term=News&utm_content=www',
+    publishedAt: '2026-12-01T18:15:05.000Z',
+    excerpt: 'Adam Layton, a former UFC executive, now works as the senior vice president of NASCAR International after taking on the unique role a few months ago. The position focuses on strategy development, event operations and revenue generation for its three national series in the U.S.,…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6lmAQRL0/s6/brazilian-fans.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a5',
+    series: 'nascar',
+    headline: 'StarCom Racing to make surprise NASCAR Cup return in 2027',
+    source: 'Motorsport.com NASCAR',
+    url: 'https://www.motorsport.com/nascar-cup/news/starcom-racing-is-returning-to-nascar-cup-competition-in-2027/10879756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-NASCAR-CUP&utm_term=News&utm_content=www',
+    publishedAt: '2026-12-01T18:05:14.000Z',
+    excerpt: 'StarCom Racing will be back on the NASCAR Cup grid in 2027, announcing plans to compete part-time as an open entry with the driver or drivers yet to be revealed.The team has been absent from the grid since 2022, competing at the highest level of NASCAR between 2017 and 2021 with…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6DGgZKxY/s6/00-2.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a6',
     series: 'nascar',
     headline: 'Kevin Harvick offers retirement advice to Denny Hamlin',
     source: 'Motorsport.com NASCAR',
@@ -50,80 +105,25 @@ const HOMEPAGE_ARTICLES = [
     imageCredit: ''
   },
   {
-    id: 'a2',
-    series: 'f1',
-    headline: 'George Russell denied Qatar victory after freak incident as Kimi Antonell wins',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/george-russell-denied-qatar-victory-after-freak-incident-as-kimi-antonell-wins',
-    publishedAt: '2026-11-29T17:28:00.000Z',
-    excerpt: 'Kimi Antonelli claimed a 10th grand prix win of the season - but only after team-mate George Russell was denied in a freak incident.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Antonelli/Antonelli-Russell-Qatar.jpg?v=1795893753&width=1800&height=945&quality=75&crop=6000%2C3150%2C0%2C425',
-    imageCredit: 'Antonelli Russell Qatar'
-  },
-  {
-    id: 'a3',
-    series: 'f1',
-    headline: 'Podcast: Would Antonelli really have gifted Russell victory?',
-    source: 'The Race',
-    url: 'https://www.the-race.com/formula-1/qatar-gp-f1-podcast-would-antonelli-really-gift-russell-victory/',
-    publishedAt: '2026-11-30T09:10:00.000Z',
-    excerpt: 'The Race F1 Podcast asks whether world champion Kimi Antonelli would actually have handed Qatar GP victory over to Mercedes team-mate George Russell',
-    imageUrl: 'https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/11/XPB_1458336_HiRes.jpg',
-    imageCredit: ''
-  },
-  {
-    id: 'a4',
-    series: 'f1',
-    headline: 'Why freak debris destroyed George Russell victory hopes explained',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/why-freak-debris-destroyed-george-russell-victory-hopes-explained',
-    publishedAt: '2026-11-30T07:10:00.000Z',
-    excerpt: 'RacingNews365\'s technical expert Paolo Filisetti has the details on how much George Russell\'s damage would have cost him.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Russell-damage-Qatar.jpeg?v=1795978524&width=1200&height=630&quality=75&crop=1536%2C806%2C0%2C109',
-    imageCredit: 'Russell damage Qatar'
-  },
-  {
-    id: 'a5',
-    series: 'nascar',
-    headline: 'Dale Jr. second guesses one piece of Hendrick crew chief shuffle',
-    source: 'Motorsport.com NASCAR',
-    url: 'https://www.motorsport.com/nascar-cup/news/dale-jr-second-guesses-one-piece-of-hendrick-crew-chief-shuffle/10879520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-NASCAR-CUP&utm_term=News&utm_content=www',
-    publishedAt: '2026-11-30T19:57:26.000Z',
-    excerpt: 'Dale Earnhardt Jr. wishes Corey Day could have remained with crew chief Adam Wall one more year in their pursuit of a NASCAR O’Reilly Series championship together at Hendrick Motorsports.Instead, Wall was the new element introduced into the Cup Series rotation, with the…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6zoDaw70/s6/5-1-26-day-wall-talk-texas.jpg',
-    imageCredit: ''
-  },
-  {
-    id: 'a6',
-    series: 'nascar',
-    headline: 'Why Kyle Larson wants NASCAR’s 900hp engines back',
-    source: 'Motorsport.com NASCAR',
-    url: 'https://www.motorsport.com/nascar-cup/news/kyle-larson-credits-nascars-horsepower-response-wants-more/10879183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-NASCAR-CUP&utm_term=News&utm_content=www',
-    publishedAt: '2026-11-29T18:40:52.000Z',
-    excerpt: 'Kyle Larson believes NASCAR has become more responsive to feedback from competitors under new CEO Steve O’Donnell.Recent changes have included moving away from the decade-long playoff format, revised practice and qualifying procedures, and increased horsepower for the 2027 Cup…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0arE5vp2/s6/kyle-larson-hendrick-motorspor-2.jpg',
-    imageCredit: ''
-  },
-  {
     id: 'a7',
     series: 'motogp',
-    headline: 'Marquez to test for Ducati two days after retirement',
-    source: 'The Race',
-    url: 'https://www.the-race.com/motogp/marc-marquez-testing-ducati-two-days-after-motogp-retirement/',
-    publishedAt: '2026-11-30T16:36:46.000Z',
-    excerpt: 'Retiring Ducati MotoGP champion Marc Marquez will ride the manufacturer\'s 850cc prototype in the post-season Valencia test',
-    imageUrl: 'https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/11/GnG_1368860_HiRes.jpg',
+    headline: 'Late Alex Marquez Ducati MotoGP switch “completely ruled out” after KTM debut',
+    source: 'Crash.net',
+    url: 'https://www.crash.net/motogp/news/1111775/1/late-alex-marquez-ducati-motogp-switch-completely-ruled-out-after-ktm-debut',
+    publishedAt: '2026-12-02T09:35:20.000Z',
+    excerpt: 'Alex Marquez has “completely ruled out” any possibility of him making a late switch to Ducati for the 2027 MotoGP season.',
+    imageUrl: 'https://www.crash.net/sites/default/files/2026-12/alex-marquez_1600x900.jpg?width=1600&aspect_ratio=16:9',
     imageCredit: ''
   },
   {
     id: 'a8',
     series: 'other',
-    headline: 'Isle of Man TT announces change of leadership structure after key figure retires',
+    headline: '‘Lifetime contract signed’ - Alex Albon marries long-time partner Lily Muni He',
     source: 'Crash.net',
-    url: 'https://www.crash.net/rr/news/1111569/1/isle-man-tt-announces-change-leadership-structure-after-key-figure-retires',
-    publishedAt: '2026-11-30T14:10:11.000Z',
-    excerpt: 'The Isle of Man TT has announced a change to its leadership structure after the retirement of Clerk of the Course Gary Thompson.',
-    imageUrl: 'https://www.crash.net/sites/default/files/2026-05/1q2a4593-jpg.jpeg?width=1600&aspect_ratio=16:9',
+    url: 'https://www.crash.net/f1/news/1111774/1/lifetime-contract-signed-alex-albon-marries-long-time-partner-lily-muni-he',
+    publishedAt: '2026-12-02T09:24:47.000Z',
+    excerpt: 'Alex Albon and Lily Muni He have tied the knot at an intimate wedding ceremony.',
+    imageUrl: 'https://www.crash.net/sites/default/files/2026-12/1.png?width=1600&aspect_ratio=16:9',
     imageCredit: ''
   }
 ];
@@ -136,47 +136,47 @@ const HOMEPAGE_ARTICLES = [
 const HOMEPAGE_ALTERNATES = [
   {
     id: 'a101',
-    series: 'motogp',
-    headline: 'The seismic repercussions of Marquez’s MotoGP retirement',
-    source: 'Autosport',
-    url: 'https://www.autosport.com/motogp/news/the-seismic-repercussions-of-marquezs-motogp-retirement/10879430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
-    publishedAt: '2026-11-30T13:00:12.000Z',
-    excerpt: 'Four days after Marc Marquez caught the entire world off guard with the sudden announcement of his retirement, the MotoGP paddock is gradually emerging from its state of shock. So too are the fans, the journalists, the championship’s management and the Ducati executives, whose…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/Y9lNxGx2/s6/marc-marquez-ducati-team-3.jpg',
+    series: 'f1',
+    headline: 'The Red Bull vs McLaren ‘showdown\' worth millions and momentum',
+    source: 'Sky Sports F1',
+    url: 'https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race',
+    publishedAt: '2026-12-02T06:00:00.000Z',
+    excerpt: 'Formula 1\'s two biggest prizes for the 2026 season may have been wrapped up already as the sport prepares for its season-ending round this weekend, but there are several other intriguing fights still to settle at the Abu Dhabi Grand Prix.',
+    imageUrl: 'https://e0.365dm.com/26/12/1600x900/skysports-lando-norris-max-verstappen_7421545.jpg?20261201160114&outputformat=webp',
     imageCredit: ''
   },
   {
     id: 'a102',
-    series: 'motogp',
-    headline: 'Marc Marquez ‘a possibility’ for Valencia MotoGP test despite retirement',
-    source: 'Crash.net',
-    url: 'https://www.crash.net/motogp/news/1111563/1/marc-marquez-possibility-valencia-motogp-test-despite-retirement',
-    publishedAt: '2026-11-30T11:35:03.000Z',
-    excerpt: 'Marc Marquez is tipped to return to the track at Valencia on Tuesday for the official start of the 850cc MotoGP era.',
-    imageUrl: 'https://www.crash.net/sites/default/files/2026-11/gng_1368816_hires_1600x900.jpg?width=1600&aspect_ratio=16:9',
-    imageCredit: ''
+    series: 'f1',
+    headline: 'Cadillac reveal Valtteri Bottas investigation after \'right decision\' to continue together',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/cadillac-reveal-valtteri-bottas-investigation-after-right-decision-to-continue-together',
+    publishedAt: '2026-12-01T19:00:00.000Z',
+    excerpt: 'Cadillac CEO Dan Towriss has further explained why the team chose to continue with Valtteri Bottas and what it must do now.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Bottas/Bottas-Qatar.jpg?v=1796127426&width=1800&height=945&quality=75&crop=5394%2C2832%2C0%2C382',
+    imageCredit: 'Bottas Qatar'
   },
   {
     id: 'a103',
     series: 'motogp',
-    headline: 'The seismic repercussions of Marc Marquez’s MotoGP retirement',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/motogp/news/el-seismo-que-desencadena-la-retirada-de-marc-marquez/10879403/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-11-30T13:01:14.000Z',
-    excerpt: 'Four days after Marc Marquez caught the entire world off guard with the sudden announcement of his retirement, the MotoGP paddock is gradually emerging from its state of shock. So too are the fans, the journalists, the championship’s management and the Ducati executives, whose…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0o5AadwY/s6/marc-marquez-ducati-team-2.jpg',
+    headline: 'The performance drop from MotoGP\'s 1000cc bikes to 850cc as shown in Valencia test',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/motogp/news/performance-drop-from-motogp-1000cc-bikes-to-850cc/10879811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-02T09:40:25.000Z',
+    excerpt: 'That MotoGP’s new breed of 850cc bikes will be slower than their predecessors had been known for years. Slashing speed and making racing safer had been one of the key goals for MotoGP when it began devising the 2027 technical regulations.However, with all previous tests having…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0R7B3gg2/s6/marco-bezzecchi-aprilia-racing-2.jpg',
     imageCredit: ''
   },
   {
     id: 'a104',
     series: 'f1',
-    headline: 'Toto Wolff backs Verstappen-Antonelli partnership as Hamilton F1 record at risk - RacingNews365 Review',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/toto-wolff-backs-verstappen-antonelli-partnership-as-hamilton-f1-record-at-risk-racingnews365-review',
-    publishedAt: '2026-11-30T21:00:00.000Z',
-    excerpt: 'Catch up on the biggest news stories of the day with the RacingNews365 Review!',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Antonelli/XPB_1455470_HiRes.jpg?v=1795323021&width=1800&height=945&quality=75&crop=5185%2C2722%2C0%2C369',
-    imageCredit: 'Antonelli Verstappen Las Vegas'
+    headline: 'Will Buxton addresses “silly” George Russell saga after ‘spinning the truth’ claims',
+    source: 'Crash.net',
+    url: 'https://www.crash.net/f1/news/1111776/1/will-buxton-addresses-silly-george-russell-saga-after-spinning-truth-claims',
+    publishedAt: '2026-12-02T10:00:42.000Z',
+    excerpt: 'Will Buxton responds to George Russell after Mercedes driver hit out at the broadcaster.',
+    imageUrl: 'https://www.crash.net/sites/default/files/2026-12/xpb_1445276_hires.jpg?width=1600&aspect_ratio=16:9',
+    imageCredit: ''
   }
 ];
 
