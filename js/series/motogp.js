@@ -193,8 +193,23 @@ const MOTOGP_RESULTS={
   // Grand Prix' + cyclenews.com results (sprint/GP top 10, Bezzecchi pole 1:50.028 agree).
   20:{sprintWinner:'M. Marquez',  winner:'Bezzecchi',      p2:'M. Marquez', p3:'R. Fernandez',    pole:'Bezzecchi',
      note:'Polesitter Bezzecchi won the GP by 3.083s over M. Marquez, with R. Fernandez third; M. Marquez had won Saturday\'s sprint (Di Giannantonio, Martin) after Bezzecchi crashed out. M. Marquez extended his lead to 60 over Martin but the title was NOT decided - the earliest clinch is now Portugal. Jake Dixon stood in for Mir at Honda.'},
+  // R21 Portimao (Sprint 2026-11-21, GP 2026-11-22) — Wikipedia '2026 Portuguese
+  // motorcycle Grand Prix' (sprint top 10 + full GP table, pole 1:37.201) + motogp.com
+  // race report (news/2026/11/22/bezzecchi-wins-in-portugal-...). Bezzecchi won both.
+  21:{sprintWinner:'Bezzecchi',  winner:'Bezzecchi',      p2:'Martin',     p3:'R. Fernandez',    pole:'Bezzecchi',
+     note:'Pole-sitter Bezzecchi won both the sprint and the GP, beating Aprilia team-mate Martin by 3.845s with R. Fernandez third. M. Marquez crashed out of the sprint but finished 8th on Sunday, enough to clinch his 8th premier-class title with one round to spare. Lecuona rode the Ducati Lenovo in place of the injured Bagnaia.'},
+  // R22 Valencia (Sprint 2026-11-28, GP 2026-11-29) — Wikipedia '2026 Valencian
+  // motorcycle Grand Prix' (full GP table, pole 1:27.844) + motogp.com sprint and race
+  // reports (sprint order P1-P9 from motogp.com; the Wikipedia sprint table conflicts and
+  // is NOT used — motogp.com order reproduces every published points total).
+  22:{sprintWinner:'Bezzecchi',  winner:'R. Fernandez',   p2:'M. Marquez', p3:'Acosta',          pole:'Bezzecchi',
+     note:'Pole-sitter Bezzecchi won the sprint; R. Fernandez won the GP by 2.2s from the newly crowned champion M. Marquez (an emotional farewell per motogp.com), with Acosta third from P10 on the grid. A. Marquez missed the GP ill; Lecuona crashed on lap 1. Aprilia were confirmed 2026 Constructors\' champions.'},
 };
 
+// Riders' championship after R22 Valencia (final). Top 15 (459/419/416/334/325/310/308/
+// 208/173/167/148/129/125/87/82) match Wikipedia's season table; rows 16-28 are
+// arithmetic = R20 total + sprint pts + GP pts from the verified R21/R22 classifications
+// (no published full table fetched). Lecuona/Razgatlioglu no longer tied. Prior note:
 // Riders' championship after R20 Qatar (Sprint 2026-11-07, GP 2026-11-08) — Wikipedia
 // season + Qatar GP pages (full table; top 5 431/371/357/309/294 match cyclenews). Arithmetic:
 // every row = R19 total + sprint pts + GP pts (Dixon 2, new). Lecuona/Razgatlioglu tie 18, Wikipedia order.
@@ -211,48 +226,50 @@ const MOTOGP_RESULTS={
 // Vinales, Lecuona). Martin and R. Fernandez did not score. Order as published.
 // gap = points − leader. Zero-point riders omitted as before.
 const MOTOGP_STANDINGS=[
-  {pos:1, rider:'M. Marquez', points:431, gap:0},
-  {pos:2, rider:'Martin', points:371, gap:-60},
-  {pos:3, rider:'Bezzecchi', points:357, gap:-74},
-  {pos:4, rider:'Acosta', points:309, gap:-122},
-  {pos:5, rider:'Ogura', points:294, gap:-137},
-  {pos:6, rider:'Di Giannantonio', points:282, gap:-149},
-  {pos:7, rider:'R. Fernandez', points:258, gap:-173},
-  {pos:8, rider:'A. Marquez', points:197, gap:-234},
-  {pos:9, rider:'Bagnaia', points:173, gap:-258},
-  {pos:10, rider:'Bastianini', points:147, gap:-284},
-  {pos:11, rider:'Aldeguer', points:129, gap:-302},
-  {pos:12, rider:'Binder', points:118, gap:-313},
-  {pos:13, rider:'Marini', points:117, gap:-314},
-  {pos:14, rider:'Quartararo', points:79, gap:-352},
-  {pos:15, rider:'Moreira', points:78, gap:-353},
-  {pos:16, rider:'Morbidelli', points:70, gap:-361},
-  {pos:17, rider:'Zarco', points:63, gap:-368},
-  {pos:18, rider:'Mir', points:33, gap:-398},
-  {pos:19, rider:'Miller', points:31, gap:-400},
-  {pos:20, rider:'Rins', points:29, gap:-402},
-  {pos:21, rider:'Lecuona', points:18, gap:-413},
-  {pos:22, rider:'Razgatlioglu', points:18, gap:-413},
-  {pos:23, rider:'Vinales', points:17, gap:-414},
-  {pos:24, rider:'A. Fernandez', points:6, gap:-425},
-  {pos:25, rider:'P. Espargaro', points:5, gap:-426},
-  {pos:26, rider:'Chantra', points:3, gap:-428},
-  {pos:27, rider:'Nakagami', points:3, gap:-428},
-  {pos:28, rider:'Dixon', points:2, gap:-429},
+  {pos:1, rider:'M. Marquez', points:459, gap:0},
+  {pos:2, rider:'Bezzecchi', points:419, gap:-40},
+  {pos:3, rider:'Martin', points:416, gap:-43},
+  {pos:4, rider:'Acosta', points:334, gap:-125},
+  {pos:5, rider:'Ogura', points:325, gap:-134},
+  {pos:6, rider:'Di Giannantonio', points:310, gap:-149},
+  {pos:7, rider:'R. Fernandez', points:308, gap:-151},
+  {pos:8, rider:'A. Marquez', points:208, gap:-251},
+  {pos:9, rider:'Bagnaia', points:173, gap:-286},
+  {pos:10, rider:'Bastianini', points:167, gap:-292},
+  {pos:11, rider:'Aldeguer', points:148, gap:-311},
+  {pos:12, rider:'Binder', points:129, gap:-330},
+  {pos:13, rider:'Marini', points:125, gap:-334},
+  {pos:14, rider:'Quartararo', points:87, gap:-372},
+  {pos:15, rider:'Moreira', points:82, gap:-377},
+  {pos:16, rider:'Morbidelli', points:71, gap:-388},
+  {pos:17, rider:'Zarco', points:66, gap:-393},
+  {pos:18, rider:'Mir', points:39, gap:-420},
+  {pos:19, rider:'Miller', points:34, gap:-425},
+  {pos:20, rider:'Rins', points:31, gap:-428},
+  {pos:21, rider:'Lecuona', points:25, gap:-434},
+  {pos:22, rider:'Razgatlioglu', points:18, gap:-441},
+  {pos:23, rider:'Vinales', points:17, gap:-442},
+  {pos:24, rider:'P. Espargaro', points:11, gap:-448},
+  {pos:25, rider:'A. Fernandez', points:6, gap:-453},
+  {pos:26, rider:'Chantra', points:3, gap:-456},
+  {pos:27, rider:'Nakagami', points:3, gap:-456},
+  {pos:28, rider:'Dixon', points:2, gap:-457},
 ];
 
-// Constructors' championship after R20 Qatar — Wikipedia (Ducati 569, Aprilia 561, KTM 363,
+// Constructors' championship after R22 Valencia — Wikipedia season page (Aprilia 635, Ducati 614,
+// KTM 401, Honda 203, Yamaha 113; Aprilia champions per motogp.com). Arithmetic check vs the R20 table +
+// best sprint/GP finisher per make across R21+R22 reproduces all five. Prior: after R20 Qatar — Wikipedia (Ducati 569, Aprilia 561, KTM 363,
 // Honda 190, Yamaha 105); arithmetic vs R19 + best sprint/GP finisher per make. Prior note: after R19 — Wikipedia season page + Malaysian GP
 // page (Ducati 537, Aprilia 529, KTM 348, Honda 178, Yamaha 105). Arithmetic
 // check vs R18 + best sprint finisher per make (Ducati 9, KTM 12, Aprilia 7,
 // Honda 2) + best GP finisher per make (Ducati 25, KTM 20, Aprilia 13, Honda 9,
 // Yamaha 5).
 const MOTOGP_CONSTRUCTORS=[
-  {pos:1, constructor:'Ducati',  points:569, gap:0},
-  {pos:2, constructor:'Aprilia', points:561, gap:-8},
-  {pos:3, constructor:'KTM',     points:363, gap:-206},
-  {pos:4, constructor:'Honda',   points:190, gap:-379},
-  {pos:5, constructor:'Yamaha',  points:105, gap:-464},
+  {pos:1, constructor:'Aprilia', points:635, gap:0},
+  {pos:2, constructor:'Ducati',  points:614, gap:-21},
+  {pos:3, constructor:'KTM',     points:401, gap:-234},
+  {pos:4, constructor:'Honda',   points:203, gap:-432},
+  {pos:5, constructor:'Yamaha',  points:113, gap:-522},
 ];
 
 // Per-round official Sunday-GP recaps from the MotoGP YouTube channel
@@ -392,7 +409,7 @@ function selectMotoGPRace(round){
 function renderMotoGPStandings(){
   const content=document.getElementById('main-content');
   const top=renderSeriesBanner('motogp','standings')+renderBackToSeriesHome('motogp');
-  const hdr=`<div class="section-title"><span>MotoGP Riders · 2026 · After R20 Qatar</span><span>Sprint + GP points</span></div>`;
+  const hdr=`<div class="section-title"><span>MotoGP Riders · 2026 · After R22 Valencia</span><span>Sprint + GP points</span></div>`;
   const rows=MOTOGP_STANDINGS.map(d=>{
     const info=motogpRider(d.rider);
     const isSelected=selectedMotoGPRider===d.rider;
@@ -411,7 +428,7 @@ function renderMotoGPStandings(){
       ${breakdown}
     </div>`;
   }).join('');
-  const conHdr=`<div class="section-title"><span>Constructors</span><span>After R20</span></div>`;
+  const conHdr=`<div class="section-title"><span>Constructors</span><span>After R22</span></div>`;
   const conRows=MOTOGP_CONSTRUCTORS.map(c=>`<div class="champ-row">
       <div class="champ-pos" style="color:${c.pos===1?'var(--yellow)':c.pos<=3?'var(--green)':'var(--text)'}">${c.pos}</div>
       <div class="flag-cell" style="color:${motogpBikeColor(c.constructor)};font-size:18px;">●</div>
@@ -420,7 +437,7 @@ function renderMotoGPStandings(){
       <div class="champ-gap" style="color:${c.pos===1?'var(--yellow)':'var(--muted)'}">${c.pos===1?'LEADER':c.gap}</div>
     </div>`).join('');
   content.innerHTML=top+hdr+rows+conHdr+conRows;
-  setStats(`${MOTOGP_STANDINGS[0].points} pts`,MOTOGP_STANDINGS[0].rider,'RIDERS','R20/22');
+  setStats(`${MOTOGP_STANDINGS[0].points} pts`,MOTOGP_STANDINGS[0].rider,'RIDERS','R22/22');
 }
 
 function renderMotoGPRiderBreakdown(name,info,points,pos){
