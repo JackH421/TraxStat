@@ -526,8 +526,8 @@ const HARDCODED_RACES={
       {position:'1',Driver:{driverId:'max_verstappen',familyName:'Verstappen',nationality:'Dutch'},Constructor:{name:'Red Bull'},points:'25',laps:'58',Time:{time:'1:27:36.635'},status:'Finished',FastestLap:{rank:'1',lap:'36',Time:{time:'1:27.335'}}},
       {position:'2',Driver:{driverId:'piastri',familyName:'Piastri',nationality:'Australian'},Constructor:{name:'McLaren'},points:'18',laps:'58',Time:{time:'+1.672'},status:'Finished',FastestLap:{rank:'6',lap:'37',Time:{time:'1:28.070'}}},
       {position:'3',Driver:{driverId:'antonelli',familyName:'Antonelli',nationality:'Italian'},Constructor:{name:'Mercedes'},points:'15',laps:'58',Time:{time:'+2.315'},status:'Finished',FastestLap:{rank:'8',lap:'46',Time:{time:'1:28.226'}}},
-      {position:'4',Driver:{driverId:'norris',familyName:'Norris',nationality:'British'},Constructor:{name:'McLaren'},points:'12',laps:'58',Time:{time:'+8.790'},status:'Finished',FastestLap:{rank:'4',lap:'33',Time:{time:'1:27.949'}}},
-      {position:'5',Driver:{driverId:'russell',familyName:'Russell',nationality:'British'},Constructor:{name:'Mercedes'},points:'10',laps:'58',Time:{time:'+9.533'},status:'Finished',FastestLap:{rank:'3',lap:'40',Time:{time:'1:27.850'}}},
+      {position:'4',Driver:{driverId:'russell',familyName:'Russell',nationality:'British'},Constructor:{name:'Mercedes'},points:'12',laps:'58',Time:{time:'+9.533'},status:'Finished',FastestLap:{rank:'3',lap:'40',Time:{time:'1:27.850'}}},
+      {position:'5',Driver:{driverId:'norris',familyName:'Norris',nationality:'British'},Constructor:{name:'McLaren'},points:'10',laps:'58',Time:{time:'+13.790'},status:'Finished',FastestLap:{rank:'4',lap:'33',Time:{time:'1:27.949'}}},
       {position:'6',Driver:{driverId:'hamilton',familyName:'Hamilton',nationality:'British'},Constructor:{name:'Ferrari'},points:'8',laps:'58',Time:{time:'+15.802'},status:'Finished',FastestLap:{rank:'2',lap:'44',Time:{time:'1:27.508'}}},
       {position:'7',Driver:{driverId:'leclerc',familyName:'Leclerc',nationality:'Monegasque'},Constructor:{name:'Ferrari'},points:'6',laps:'58',Time:{time:'+17.050'},status:'Finished',FastestLap:{rank:'5',lap:'45',Time:{time:'1:27.970'}}},
       {position:'8',Driver:{driverId:'hadjar',familyName:'Hadjar',nationality:'French'},Constructor:{name:'Red Bull'},points:'4',laps:'58',Time:{time:'+23.772'},status:'Finished',FastestLap:{rank:'7',lap:'40',Time:{time:'1:28.109'}}},
@@ -557,8 +557,8 @@ const HARDCODED_RACES={
 const HARDCODED_DRIVER_STANDINGS=[
   {position:'1',points:'442',Driver:{driverId:'antonelli',familyName:'Antonelli',givenName:'Andrea Kimi',nationality:'Italian'},Constructors:[{name:'Mercedes'}]},
   {position:'2',points:'341',Driver:{driverId:'max_verstappen',familyName:'Verstappen',givenName:'Max',nationality:'Dutch'},Constructors:[{name:'Red Bull'}]},
-  {position:'3',points:'292',Driver:{driverId:'russell',familyName:'Russell',givenName:'George',nationality:'British'},Constructors:[{name:'Mercedes'}]},
-  {position:'4',points:'286',Driver:{driverId:'norris',familyName:'Norris',givenName:'Lando',nationality:'British'},Constructors:[{name:'McLaren'}]},
+  {position:'3',points:'294',Driver:{driverId:'russell',familyName:'Russell',givenName:'George',nationality:'British'},Constructors:[{name:'Mercedes'}]},
+  {position:'4',points:'284',Driver:{driverId:'norris',familyName:'Norris',givenName:'Lando',nationality:'British'},Constructors:[{name:'McLaren'}]},
   {position:'5',points:'283',Driver:{driverId:'hamilton',familyName:'Hamilton',givenName:'Lewis',nationality:'British'},Constructors:[{name:'Ferrari'}]},
   {position:'6',points:'262',Driver:{driverId:'leclerc',familyName:'Leclerc',givenName:'Charles',nationality:'Monegasque'},Constructors:[{name:'Ferrari'}]},
   {position:'7',points:'200',Driver:{driverId:'piastri',familyName:'Piastri',givenName:'Oscar',nationality:'Australian'},Constructors:[{name:'McLaren'}]},
@@ -583,10 +583,10 @@ const HARDCODED_DRIVER_STANDINGS=[
 ];
 
 const HARDCODED_CONSTRUCTOR_STANDINGS=[
-  {position:'1',points:'734',Constructor:{name:'Mercedes',nationality:'German'}},
+  {position:'1',points:'736',Constructor:{name:'Mercedes',nationality:'German'}},
   {position:'2',points:'545',Constructor:{name:'Ferrari',nationality:'Italian'}},
-  {position:'3',points:'486',Constructor:{name:'McLaren',nationality:'British'}},
-  {position:'4',points:'485',Constructor:{name:'Red Bull',nationality:'Austrian'}},
+  {position:'3',points:'485',Constructor:{name:'Red Bull',nationality:'Austrian'}},
+  {position:'4',points:'484',Constructor:{name:'McLaren',nationality:'British'}},
   {position:'5',points:'116',Constructor:{name:'Racing Bulls',nationality:'Italian'}},
   {position:'6',points:'89',Constructor:{name:'Alpine F1 Team',nationality:'French'}},
   {position:'7',points:'32',Constructor:{name:'Haas F1 Team',nationality:'American'}},
