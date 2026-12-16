@@ -41,16 +41,49 @@ const HOMEPAGE_ARTICLES = [
   {
     id: 'a1',
     series: 'f1',
-    headline: 'Ferrari told how best to utilise Christian Horner as crucial decision awaits',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/ferrari-told-how-best-to-utilise-christian-horner-as-crucial-decision-awaits',
-    publishedAt: '2026-12-16T05:30:00.000Z',
-    excerpt: 'Ferrari is weighing up its options to replace Fred Vasseur. Bernie Ecclestone has explained why he feels it should be Christian Horner and how the Italian team should approach his potential leadership.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Christian-Horner_2026-10-15-152329_dcvc.jpg?v=1792077811&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
-    imageCredit: 'Christian Horner'
+    headline: 'Cadillac F1 owners cleared from criminal investigation in United States',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-16T16:49:01.000Z',
+    excerpt: 'Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies.The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg',
+    imageCredit: ''
   },
   {
     id: 'a2',
+    series: 'f1',
+    headline: 'US government ends investigation into Cadillac F1 owner\'s firms',
+    source: 'The Race',
+    url: 'https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/',
+    publishedAt: '2026-12-16T14:51:11.000Z',
+    excerpt: 'Cadillac Formula 1 team majority-owner Mark Walter\'s insurance companies are no longer the subject of investigation by the US Department of Justice',
+    imageUrl: 'https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/12/XPB_1458135_HiRes.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a3',
+    series: 'f1',
+    headline: 'What Ferrari wants in its next team principal: "We need leadership, not big names"',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-16T17:03:19.000Z',
+    excerpt: 'Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari\'s traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a4',
+    series: 'nascar',
+    headline: 'Judge calls out lack of specifics in damage claims after latest JGR/Spire hearing',
+    source: 'Racer',
+    url: 'https://racer.com/2026/12/16/judge-calls-out-lack-of-specifics-in-damage-claims-after-latest-jgr-spire-hearing',
+    publishedAt: '2026-12-16T13:13:10.000Z',
+    excerpt: 'Judge Susan C. Rodriguez had a lot to digest Tuesday night after a summary judgment hearing in the Joe Gibbs Racing vs. Chris Gabehart vs. Spire Motorsports lawsuit, during which she repeatedly expressed disappointment with the lack of specificity regarding the alleged stolen…',
+    imageUrl: '',
+    imageCredit: ''
+  },
+  {
+    id: 'a5',
     series: 'nascar',
     headline: 'Judge to JGR: \'This can\'t be a trial by surprise\' in Gabehart, Spire case',
     source: 'Motorsport.com NASCAR',
@@ -61,29 +94,7 @@ const HOMEPAGE_ARTICLES = [
     imageCredit: ''
   },
   {
-    id: 'a3',
-    series: 'f1',
-    headline: 'Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-16T00:40:18.000Z',
-    excerpt: 'Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur.Speaking on Sky Sports News after Vasseur resigned from his role as team principal with immediate effect citing "personal reasons", the 1997 Formula 1 world champion aimed his sharpest fire…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg',
-    imageCredit: ''
-  },
-  {
-    id: 'a4',
-    series: 'f1',
-    headline: 'Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-16T00:30:16.000Z',
-    excerpt: 'Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs.Speaking on Sky Sports News hours after Vasseur stepped down citing "personal reasons", former Formula 1 driver and Sky pundit Martin Brundle…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg',
-    imageCredit: ''
-  },
-  {
-    id: 'a5',
+    id: 'a6',
     series: 'nascar',
     headline: 'Kris Wright secures full-time NASCAR Truck ride for 2027',
     source: 'Motorsport.com',
@@ -94,36 +105,25 @@ const HOMEPAGE_ARTICLES = [
     imageCredit: ''
   },
   {
-    id: 'a6',
-    series: 'nascar',
-    headline: 'Roush Fenway Racing name returns with new look',
-    source: 'Motorsport.com NASCAR',
-    url: 'https://www.motorsport.com/nascar-cup/news/roush-fenway-racing-name-returns-with-new-look/10882859/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-NASCAR-CUP&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-15T16:01:34.000Z',
-    excerpt: 'RFK Racing is once again Roush Fenway Racing.The organization revealed on Tuesday morning that it has rebranded to the name used from 2007 to 2021 when Fenway Sports Group first invested into the longstanding Ford NASCAR program founded by Jack Roush.The rebrand comes amidst the…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YpbA4BW0/s6/roush.jpg',
-    imageCredit: ''
-  },
-  {
     id: 'a7',
-    series: 'wec',
-    headline: 'Watch &#8216;Beyond the Machine: A Desder Motorsport Film&#8217;',
-    source: 'Sportscar365',
-    url: 'https://sportscar365.com/sro/world-challenge-america/watch-beyond-the-machine-a-desder-motorsport-film/',
-    publishedAt: '2026-12-16T05:01:53.000Z',
-    excerpt: 'A look into the passion of motorsport for Desder, the title sponsor for this year\'s Indy 8 Hour...',
-    imageUrl: 'https://sportscar365.com/wp-content/uploads/2026/12/watch-beyond-the-machine-a-desde-1000x600.jpg',
+    series: 'other',
+    headline: 'Jaguar FE academy boosts young drivers and engineers',
+    source: 'Racer',
+    url: 'https://racer.com/2026/12/16/jaguar-fe-academy-boosts-young-drivers-and-engineers',
+    publishedAt: '2026-12-16T17:44:00.000Z',
+    excerpt: 'While all Formula E teams already support young talent – as necessitated by the compulsory rookie tests and free practice sessions held each season – this is the first time a Formula E team has established a dedicated academy program akin to those seen at most Formula 1 teams,…',
+    imageUrl: '',
     imageCredit: ''
   },
   {
     id: 'a8',
-    series: 'other',
-    headline: 'Bell, Gurney, Ickx and Miles headline Sebring’s Fourth “Class of 75”',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/imsa/news/bell-gurney-ickx-and-miles-headline-sebrings-fourth-class-of-75-/10883085/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-15T23:32:47.000Z',
-    excerpt: 'Overall race winners, class champions and endurance standouts from the 12 Hours of Sebring including Derek Bell, Dan Gurney, Jacky Ickx and Ken Miles have been selected as part of the fourth "Class of 75" driver group.This elite list recognizes the most successful drivers in the…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/2GzWdEO0/s6/dan-gurney.jpg',
+    series: 'indycar',
+    headline: 'F2 champion Dunne joins Dale Coyne 2027 IndyCar line-up',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/indycar/news/f2-champion-dunne-joins-dale-coyne-2027-indycar-line-up/10883272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-16T15:25:58.000Z',
+    excerpt: 'Dale Coyne Racing has completed its 2027 driver line-up by signing Formula 2 champion Alex Dunne to drive the #18 Kingspan Honda entry for the full IndyCar season.The move brings Dunne to North American open-wheel racing after his 2026 title run and makes him the first Irish…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YpbAJ1W0/s6/alex-dunne-rodin-motorsport.jpg',
     imageCredit: ''
   }
 ];
@@ -137,46 +137,46 @@ const HOMEPAGE_ALTERNATES = [
   {
     id: 'a101',
     series: 'f1',
-    headline: 'Vasseur resigns as Ferrari team principal',
-    source: 'Sky Sports F1',
-    url: 'https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal',
-    publishedAt: '2026-12-14T09:21:00.000Z',
-    excerpt: 'Fred Vasseur has resigned as Ferrari\'s team principal and general manager with immediate effect due to "personal reasons".',
-    imageUrl: 'https://e0.365dm.com/26/09/1600x900/skysports-ferrari-frederic-vasseur_7363897.jpg?20260929110534&outputformat=webp',
-    imageCredit: ''
+    headline: 'Ferrari refuse to rule out Christian Horner as new team principal',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/ferrari-refuse-to-rule-out-christian-horner-as-new-team-principal',
+    publishedAt: '2026-12-16T17:30:00.000Z',
+    excerpt: 'Former Red Bull boss Christian Horner has been linked for many months with the Scuderia.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Horner-Silverstone.jpg?v=1792739554&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C95',
+    imageCredit: 'Horner Silverstone'
   },
   {
     id: 'a102',
     series: 'f1',
-    headline: 'Ferrari drivers respond to shock Vasseur exit as McLaren confirm Lambiase start date – RacingNews365 Review',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/ferrari-drivers-respond-to-shock-vasseur-exit-as-mclaren-confirm-lambiase-start-date-racingnews365-review',
-    publishedAt: '2026-12-15T21:00:00.000Z',
-    excerpt: 'Check out the biggest stories of the day with the RacingNews365 Review!',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Hamilton/Hamilton-Leclerc-Qatar.jpg?v=1795772842&width=1200&height=630&quality=75&crop=5003%2C2627%2C0%2C354',
-    imageCredit: 'Hamilton Leclerc Qatar'
+    headline: 'Ferrari reveals name and launch date for 2027 F1 car',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-16T17:00:02.000Z',
+    excerpt: 'Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year\'s car, with a launch set for 17 February in Maranello.The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari\'s annual Christmas lunch with…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YBVjdKWY/s6/lewis-hamilton-ferrari-2.jpg',
+    imageCredit: ''
   },
   {
     id: 'a103',
-    series: 'f1',
-    headline: 'Liam Lawson turning point identified after conquering past embarrassment',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/liam-lawson-turning-point-identified-after-conquering-past-embarrassment',
-    publishedAt: '2026-12-15T19:00:00.000Z',
-    excerpt: 'Liam Lawson spent three rounds away from Racing Bulls this year; when he returned from Red Bull, he "clearly had the upper hand" over team-mate Arvid Lindblad, according to Karun Chandhok.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Lawson/XPB_1454260_HiRes.jpg?v=1795076827&width=1200&height=630&quality=75&crop=6000%2C3150%2C0%2C425',
-    imageCredit: 'Lawson Las Vegas'
+    series: 'other',
+    headline: 'What we learned from Ferrari\'s first post-Vasseur event',
+    source: 'The Race',
+    url: 'https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/',
+    publishedAt: '2026-12-16T17:07:45.000Z',
+    excerpt: 'Ferrari\'s annual media Christmas lunch took on added significance considering Fred Vasseur\'s resignation. Here\'s what we learned from it',
+    imageUrl: 'https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/abu-dhabi-gp-2026-friday-report03_c53b2891-d610-4273-b875-111d2a373695-1.jpg',
+    imageCredit: ''
   },
   {
     id: 'a104',
     series: 'f1',
-    headline: 'Bernie Ecclestone suggests Lewis Hamilton and Charles Leclerc \'got rid of\' Fred Vasseur',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/fred-vasseur-was-warned-lewis-hamilton-and-charles-leclerc-would-get-rid-of-him',
-    publishedAt: '2026-12-15T18:05:00.000Z',
-    excerpt: 'Bernie Ecclestone has suggested that Lewis Hamilton and Charles Leclerc were influential in Fred Vasseur\'s decision to resign as F1 team principal at Ferrari.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Team-Principals-and-senior-figures/XPB_1457053_HiRes.jpg?v=1795798473&width=1200&height=630&quality=75&crop=2400%2C1260%2C0%2C170',
-    imageCredit: 'Vasseur Qatar'
+    headline: 'McLaren’s 2027 F1 car sells for millions before turning a wheel',
+    source: 'Crash.net',
+    url: 'https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel',
+    publishedAt: '2026-12-16T16:30:00.000Z',
+    excerpt: 'McLaren\'s 2027 F1 challenger has fetched millions at auction, but the successful bidder will have to wait until late 2029 to take delivery of the car',
+    imageUrl: 'https://www.crash.net/sites/default/files/2026-12/xpb_1457197_hires.jpg?width=1600&aspect_ratio=16:9',
+    imageCredit: ''
   }
 ];
 
