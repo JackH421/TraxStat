@@ -41,38 +41,60 @@ const HOMEPAGE_ARTICLES = [
   {
     id: 'a1',
     series: 'f1',
-    headline: 'Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-24T17:30:03.000Z',
-    excerpt: 'Some of Red Bull’s rivals “did well politically” to secure extra engine upgrades in 2026, according to Sky Sports analyst and former Aston Martin Formula 1 strategist Bernie Collins.Red Bull Powertrains, which builds its engine with Ford and was new to the grid in 2026, emerged…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/25dLGwM0/s6/max-verstappen-red-bull-racing-a10884769-b707-2.jpg',
+    headline: 'Early signs to watch for in F1’s 2027-28 driver market',
+    source: 'Racer',
+    url: 'https://racer.com/2026/12/24/early-signs-to-watch-for-in-f1-s-2027-28-driver-market',
+    publishedAt: '2026-12-25T13:09:22.000Z',
+    excerpt: 'Job security in Formula 1 has never been the norm for most and, to many on the grid, there are real threats and also potential opportunities.',
+    imageUrl: '',
     imageCredit: ''
   },
   {
     id: 'a2',
     series: 'f1',
-    headline: 'F1 2026 Recap - Debutant Cadillac stalls after respectable debut',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-24T17:11:07.000Z',
-    excerpt: 'Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season. First up is last-placed Cadillac, which moved mountains to reach F1 only to find out the real summit is still looming in the distance.Even with the cost cap reining in the biggest…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YE9ED9qY/s6/sergio-perez-cadillac-racing-2.jpg',
+    headline: 'Oscar Piastri: First time in my career I had to adapt so much',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-25T15:30:05.000Z',
+    excerpt: 'Oscar Piastri says that 2026\'s Formula 1 cars have required "a fundamental overhaul" in driving style, and feels he\'s never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri\'s trio of podium finishes, two third…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg',
     imageCredit: ''
   },
   {
     id: 'a3',
     series: 'f1',
-    headline: 'New Alpine F1 team name confirmed as Ferrari icon makes brutal \'fired\' comment – RacingNews365 Review',
+    headline: 'Seven moments that made Liam Lawson one of F1’s stars of 2026',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/new-alpine-f1-team-name-confirmed-as-ferrari-icon-makes-brutal-fired-comment-racingnews365-review',
-    publishedAt: '2026-12-23T21:00:00.000Z',
-    excerpt: 'Check out the biggest stories of the day with the RacingNews365 Review',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Gasly/XPB_1454229_HiRes.jpg?v=1796291674&width=1200&height=630&quality=75&crop=5363%2C2816%2C0%2C98',
-    imageCredit: 'Gasly Las Vegas'
+    url: 'https://racingnews365.com/how-liam-lawson-silenced-his-critics-with-seven-outstanding-f1-performances',
+    publishedAt: '2026-12-25T17:00:00.000Z',
+    excerpt: 'From an unexpected Red Bull return to a remarkable achievement in Las Vegas, Liam Lawson enjoyed a 2026 F1 season that will live long in the memory. RacingNews365 looks back at seven of the New Zealander\'s finest moments.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Lawson/XPB_1431483_HiRes.jpg?v=1787495468&width=1200&height=630&quality=75&crop=3779%2C1984%2C0%2C69',
+    imageCredit: 'Lawson race Zandvoort'
   },
   {
     id: 'a4',
+    series: 'nascar',
+    headline: 'Full 2027 Rolex 24 at Daytona entry list',
+    source: 'Motorsport.com',
+    url: 'https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
+    publishedAt: '2026-12-25T12:46:30.000Z',
+    excerpt: 'Car numberTeamCarDriversGTP - 9 cars5JDC-Miller MotorSportsPorsche 963 Sebastien Bourdais Pietro Fittipaldi Enzo Trulli Bryce Aron6Porsche Penske MotorsportPorsche 963 Kevin Estre ...Keep reading',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/2y7AP9g6/s6/race-start.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a5',
+    series: 'nascar',
+    headline: 'Bowman’s goal for 2027: Take time to enjoy his final Cup Series season',
+    source: 'Racer',
+    url: 'https://racer.com/2026/12/24/bowman-s-goal-for-2027-enjoy-his-final-season',
+    publishedAt: '2026-12-24T21:33:59.000Z',
+    excerpt: 'Alex Bowman is putting the onus on himself to make his final NASCAR Cup Series season a good one.“I think it’s pretty easy to sit here and be like, a successful season next year would be winning races and making the Chase, and doing all the things that’s normally expected...',
+    imageUrl: '',
+    imageCredit: ''
+  },
+  {
+    id: 'a6',
     series: 'nascar',
     headline: 'Andretti Global mulls new strategist for Kirkwood after Herta’s exit',
     source: 'Racer',
@@ -83,47 +105,25 @@ const HOMEPAGE_ARTICLES = [
     imageCredit: ''
   },
   {
-    id: 'a5',
-    series: 'nascar',
-    headline: 'Best/Worst: Jimmie Johnson',
+    id: 'a7',
+    series: 'other',
+    headline: 'Team Australia looking to avenge 2025 loss when Race of Champions returns in NZ',
     source: 'Racer',
-    url: 'https://racer.com/2026/12/23/best-worst-jimmie-johnson',
-    publishedAt: '2026-12-24T10:00:00.000Z',
-    excerpt: 'With seven NASCAR Cup Series titles and 83 race wins, including two Daytona 500s, it’s no surprise that Jimmie Johnson’s memories are mainly positive.',
+    url: 'https://racer.com/2026/12/24/team-australia-looking-to-avenge-2025-loss-when-race-of-champions-returns-in-nz',
+    publishedAt: '2026-12-25T13:00:00.000Z',
+    excerpt: 'Stars of the Supercars grids in Australia and New Zealand will be among the action when the 2027 Race of Champions kicks off in Wellington, NZ, on 9-10 January.Three of the recent Supercars champions will take on the best in the world in the event, which pits the best drivers...',
     imageUrl: '',
     imageCredit: ''
   },
   {
-    id: 'a6',
-    series: 'nascar',
-    headline: 'Former NFL star Delanie Walker is looking for funding to pursue racing career',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/arca/news/former-nfl-star-delanie-walker-is-looking-for-funding-to-pursue-racing-career/10884687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-23T19:42:02.000Z',
-    excerpt: 'Delanie Walker, a former NFL player and three-time Pro Bowl tight end, wants to go racing. The 42-year-old was a tight end for 14 seasons in the NFL, but recently took part in the Dodge\'s celebrity exhibition race at Five Flags Speedway as part of their 2027 NASCAR Cup car…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/01QNDLr0/s6/gettyimages-2308329026.jpg',
-    imageCredit: ''
-  },
-  {
-    id: 'a7',
-    series: 'motogp',
-    headline: 'Marc Marquez wants to train like a MotoGP rider at start of 2027 despite retirement',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/motogp/news/why-marc-marquez-wants-to-train-like-a-motogp-rider-at-start-of-2027-despite-retirement/10884741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-24T10:29:01.000Z',
-    excerpt: 'Marc Marquez is already entering a completely new and unfamiliar chapter of his life. The 10-time world champion took everyone by surprise, including those closest to him, when he announced his premature retirement from MotoGP ahead of first practice at the Valencia Grand Prix,…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0rVPaPO0/s6/marc-marquez-ducati-team.jpg',
-    imageCredit: ''
-  },
-  {
     id: 'a8',
-    series: 'motogp',
-    headline: '“All MotoGP teams agree on introducing a transfer window" - Carlos Ezpeleta',
-    source: 'Autosport',
-    url: 'https://www.autosport.com/motogp/news/all-motogp-teams-agree-on-introducing-a-transfer-window-carlos-ezpeleta/10884768/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
-    publishedAt: '2026-12-24T15:00:02.000Z',
-    excerpt: 'The rider market for the 2027 MotoGP season was arguably the earliest to get under way and also the latest to close. Fabio Quartararo, Jorge Martin and Pedro Acosta committed to Honda, Yamaha and Ducati respectively before the season had even begun, while Manuel Gonzalez and…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6AlvlZwY/s6/carlos-ezpeleta-ceo-de-dorna-s-2.jpg',
+    series: 'wec',
+    headline: 'Sportscar365&#8217;s Race of the Year',
+    source: 'Sportscar365',
+    url: 'https://sportscar365.com/review/sportscar365s-race-of-the-year-6/',
+    publishedAt: '2026-12-25T13:00:40.000Z',
+    excerpt: 'Sportscar365 selects CrowdStrike 24 Hours of Spa as its race of the year…',
+    imageUrl: 'https://sportscar365.com/wp-content/uploads/2026/12/7e364b8a-4ba0-53d6-a0b9-e846bbf54882-1.jpg',
     imageCredit: ''
   }
 ];
@@ -136,47 +136,47 @@ const HOMEPAGE_ARTICLES = [
 const HOMEPAGE_ALTERNATES = [
   {
     id: 'a101',
-    series: 'wrc',
-    headline: 'How to go from WRC fan to Rally1 driver in five years',
-    source: 'Autosport',
-    url: 'https://www.autosport.com/wrc/news/how-to-go-from-wrc-fan-to-rally1-driver-in-five-years/10884811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
-    publishedAt: '2026-12-24T13:59:39.000Z',
-    excerpt: 'If you told avid World Rally Championship fan Romet Jurgenson five years ago that he would swap watching on the sidelines and directly compete against his compatriot and rallying hero Ott Tanak, he simply wouldn’t have believed you. But life is funny like that; a lot of the time…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/25d3DpQ0/s6/romet-jurgenson-siim-oja-m-spo.jpg',
-    imageCredit: ''
+    series: 'f1',
+    headline: 'Former Dan Ticktum employer issues sharp defence after motorsport reunion',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/former-dan-ticktum-employer-issues-sharp-defence-after-motorsport-reunion',
+    publishedAt: '2026-12-25T16:00:00.000Z',
+    excerpt: 'At the launch of Fortescue Zero Racing a couple months ago, Dan Ticktum was reunited with his former boss!',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Formula-E/Ticktum-Madrid_2026-12-23-164729_rvme.jpg?v=1798044450&width=1200&height=630&quality=75&crop=2048%2C1075%2C0%2C145',
+    imageCredit: 'Ticktum Madrid'
   },
   {
     id: 'a102',
     series: 'f1',
-    headline: 'Liam Lawson reflects on F1 lows: \'The worst thing in the world\'',
+    headline: 'Max Verstappen and Lewis Hamilton feature in five best 2026 F1 victories',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/liam-lawson-reflects-on-f1-lows-the-worst-thing-in-the-world',
-    publishedAt: '2026-12-24T18:10:00.000Z',
-    excerpt: 'Liam Lawson has not had a traditional F1 career so far and has opened up on some of the lows he endured.',
-    imageUrl: 'https://cdn.racingnews365.com/2025/Lawson/Lawson_2026-12-24-082206_ayhy.jpg?v=1798100528&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
-    imageCredit: 'Lawson'
+    url: 'https://racingnews365.com/max-verstappen-and-lewis-hamilton-feature-in-five-best-2026-f1-victories',
+    publishedAt: '2026-12-25T15:00:00.000Z',
+    excerpt: 'The 2026 F1 season featured some stunning performances, but here are five which stood out for RacingNews365.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/exclusive-max-ham.png?v=1798109201&width=1200&height=630&quality=75&crop=1920%2C1008%2C0%2C36',
+    imageCredit: 'Exclusive max ham'
   },
   {
     id: 'a103',
     series: 'f1',
-    headline: 'Haas point to \'no-blame culture\' as key in F1 recovery worth millions',
+    headline: 'Haas live up to underdog status but driver debacle overshadows gains',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/haas-point-to-no-blame-culture-as-key-in-f1-recovery-worth-millions',
-    publishedAt: '2026-12-24T17:20:00.000Z',
-    excerpt: 'Haas eventually secured seventh in the F1 constructors\' standings, but only after a strong recovery from a mid-season lull.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Bearman/XPB_1426217_HiRes.jpg?v=1784405352&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
-    imageCredit: 'Bearman Quali Belgium'
+    url: 'https://racingnews365.com/haas-live-up-to-underdog-status-but-driver-debacle-overshadows-gains',
+    publishedAt: '2026-12-25T14:00:00.000Z',
+    excerpt: 'Haas endured a mixed 2026 which ended with an impressive result in the constructors\' standings, although the dramatic of Esteban Ocon grabbed major headlines.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Bearman/Bearman-Mexico.jpg?v=1793862851&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
+    imageCredit: 'Bearman Mexico'
   },
   {
     id: 'a104',
     series: 'f1',
-    headline: 'McLaren receive huge Mercedes boost over possible thorny F1 decision',
+    headline: 'Top 10 F1 drivers of 2026 - Part 2: Who tops the RacingNews365 list?',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/mclaren-receive-huge-mercedes-boost-over-possible-thorny-f1-decision',
-    publishedAt: '2026-12-24T16:30:00.000Z',
-    excerpt: 'McLaren faces a key Mercedes decision in the coming years - and the initial signs appear to be promising.',
-    imageUrl: 'https://cdn.racingnews365.com/XPB_1456842_HiRes.jpg?v=1798098167&width=1200&height=630&quality=75&crop=6000%2C3150%2C0%2C425',
-    imageCredit: 'XPB 1456842 Hi Res'
+    url: 'https://racingnews365.com/top-10-f1-drivers-of-2026-part-2',
+    publishedAt: '2026-12-25T13:00:00.000Z',
+    excerpt: 'The RacingNews365 writing team concludes its look at the top 10 drivers of 2026.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/2026-F1-drivers-end-of-year-group.jpg?v=1797869759&width=1200&height=630&quality=75&crop=5669%2C2976%2C0%2C401',
+    imageCredit: '2026 F1 drivers end of year group'
   }
 ];
 
