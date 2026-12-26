@@ -41,35 +41,35 @@ const HOMEPAGE_ARTICLES = [
   {
     id: 'a1',
     series: 'f1',
-    headline: 'Early signs to watch for in F1’s 2027-28 driver market',
-    source: 'Racer',
-    url: 'https://racer.com/2026/12/24/early-signs-to-watch-for-in-f1-s-2027-28-driver-market',
-    publishedAt: '2026-12-25T13:09:22.000Z',
-    excerpt: 'Job security in Formula 1 has never been the norm for most and, to many on the grid, there are real threats and also potential opportunities.',
-    imageUrl: '',
+    headline: 'What Cadillac\'s ongoing brake issues says about its inferior infrastructure',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-26T15:00:02.000Z',
+    excerpt: 'For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg',
     imageCredit: ''
   },
   {
     id: 'a2',
     series: 'f1',
-    headline: 'Oscar Piastri: First time in my career I had to adapt so much',
+    headline: 'Ricciardo is still using the lessons he learned as Vettel\'s team-mate',
     source: 'Autosport',
-    url: 'https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
-    publishedAt: '2026-12-25T15:30:05.000Z',
-    excerpt: 'Oscar Piastri says that 2026\'s Formula 1 cars have required "a fundamental overhaul" in driving style, and feels he\'s never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri\'s trio of podium finishes, two third…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg',
+    url: 'https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-26T13:00:03.000Z',
+    excerpt: 'When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era.F1 switched to turbo hybrid power units and Mercedes overwhelmingly dominated that campaign, as…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg',
     imageCredit: ''
   },
   {
     id: 'a3',
     series: 'f1',
-    headline: 'Seven moments that made Liam Lawson one of F1’s stars of 2026',
+    headline: 'Liam Lawson reveals key reason behind Racing Bulls tale of the \'unexpected\'',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/how-liam-lawson-silenced-his-critics-with-seven-outstanding-f1-performances',
-    publishedAt: '2026-12-25T17:00:00.000Z',
-    excerpt: 'From an unexpected Red Bull return to a remarkable achievement in Las Vegas, Liam Lawson enjoyed a 2026 F1 season that will live long in the memory. RacingNews365 looks back at seven of the New Zealander\'s finest moments.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Lawson/XPB_1431483_HiRes.jpg?v=1787495468&width=1200&height=630&quality=75&crop=3779%2C1984%2C0%2C69',
-    imageCredit: 'Lawson race Zandvoort'
+    url: 'https://racingnews365.com/liam-lawson-reveals-key-reason-behind-racing-bulls-tale-of-the-unexpected',
+    publishedAt: '2026-12-26T17:00:00.000Z',
+    excerpt: 'It was a fabulous 2026 for Racing Bulls driver Liam Lawson. Here, he explains what he felt were the key differences behind such a campaign.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Lawson/Lawson-exclusive.png?v=1798042907&width=1200&height=630&quality=75&crop=1920%2C1008%2C0%2C36',
+    imageCredit: 'Lawson exclusive'
   },
   {
     id: 'a4',
@@ -95,36 +95,36 @@ const HOMEPAGE_ARTICLES = [
   },
   {
     id: 'a6',
-    series: 'nascar',
-    headline: 'Andretti Global mulls new strategist for Kirkwood after Herta’s exit',
-    source: 'Racer',
-    url: 'https://racer.com/2026/12/23/andretti-global-mulls-new-strategist-for-kirkwood-after-herta-s-exit',
-    publishedAt: '2026-12-24T13:21:48.000Z',
-    excerpt: 'The decision on who will fill Herta’s sizable void has yet to be made, but team principal Ron Ruzewski says it’s an active matter to resolve after Herta’s decision to leave was made public just days after his son Colton signed with Team Penske.',
-    imageUrl: '',
+    series: 'motogp',
+    headline: 'The evolution of MotoGP’s 1000cc bikes between 2012 and 2026',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/motogp/news/the-evolution-of-motogps-1000cc-bikes-between-2012-and-2026/10885037/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-26T14:00:02.000Z',
+    excerpt: 'MotoGP has changed so much over the last 15 years that it’s easy to forget that the core technical regulations governing the championship have remained largely stable.It was in 2012 that MotoGP introduced the 1000cc formula, with the new generation of bikes immediately proving…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/68yNz9x0/s6/british-grand-prix-silverstone-2.jpg',
     imageCredit: ''
   },
   {
     id: 'a7',
-    series: 'other',
-    headline: 'Team Australia looking to avenge 2025 loss when Race of Champions returns in NZ',
-    source: 'Racer',
-    url: 'https://racer.com/2026/12/24/team-australia-looking-to-avenge-2025-loss-when-race-of-champions-returns-in-nz',
-    publishedAt: '2026-12-25T13:00:00.000Z',
-    excerpt: 'Stars of the Supercars grids in Australia and New Zealand will be among the action when the 2027 Race of Champions kicks off in Wellington, NZ, on 9-10 January.Three of the recent Supercars champions will take on the best in the world in the event, which pits the best drivers...',
-    imageUrl: '',
+    series: 'motogp',
+    headline: 'How much did MotoGP’s 1000cc bikes improve between 2012 and 2026?',
+    source: 'Motorsport.com',
+    url: 'https://www.motorsport.com/motogp/news/how-much-motogps-1000cc-bikes-improved-between-2012-and-2026/10884792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
+    publishedAt: '2026-12-26T14:00:02.000Z',
+    excerpt: 'MotoGP has changed so much over the last 15 years that it’s easy to forget that the core technical regulations governing the championship have remained largely stable.It was in 2012 that MotoGP introduced the 1000cc formula, with the new generation of bikes immediately proving…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0qgKao8Y/s6/raul-fernandez-trackhouse-raci.jpg',
     imageCredit: ''
   },
   {
     id: 'a8',
-    series: 'wec',
-    headline: 'Sportscar365&#8217;s Race of the Year',
-    source: 'Sportscar365',
-    url: 'https://sportscar365.com/review/sportscar365s-race-of-the-year-6/',
-    publishedAt: '2026-12-25T13:00:40.000Z',
-    excerpt: 'Sportscar365 selects CrowdStrike 24 Hours of Spa as its race of the year…',
-    imageUrl: 'https://sportscar365.com/wp-content/uploads/2026/12/7e364b8a-4ba0-53d6-a0b9-e846bbf54882-1.jpg',
-    imageCredit: ''
+    series: 'f1',
+    headline: 'F1 2026 average finish position: the best and worst drivers revealed',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/f1-2026-average-finish-position-the-best-and-worst-drivers-revealed',
+    publishedAt: '2026-12-26T16:00:00.000Z',
+    excerpt: 'Check out the average finishing position for each driver across the 2026 F1 season.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Antonelli/XPB_1455470_HiRes.jpg?v=1795323021&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
+    imageCredit: 'Antonelli Verstappen Las Vegas'
   }
 ];
 
@@ -137,46 +137,46 @@ const HOMEPAGE_ALTERNATES = [
   {
     id: 'a101',
     series: 'f1',
-    headline: 'Former Dan Ticktum employer issues sharp defence after motorsport reunion',
+    headline: '10 controversial F1 cars that forced a ruling or rethink',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/former-dan-ticktum-employer-issues-sharp-defence-after-motorsport-reunion',
-    publishedAt: '2026-12-25T16:00:00.000Z',
-    excerpt: 'At the launch of Fortescue Zero Racing a couple months ago, Dan Ticktum was reunited with his former boss!',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Formula-E/Ticktum-Madrid_2026-12-23-164729_rvme.jpg?v=1798044450&width=1200&height=630&quality=75&crop=2048%2C1075%2C0%2C145',
-    imageCredit: 'Ticktum Madrid'
+    url: 'https://racingnews365.com/10-controversial-f1-cars-that-forced-a-ruling-or-rethink',
+    publishedAt: '2026-12-26T15:00:00.000Z',
+    excerpt: 'From a telltale movement of Lewis Hamilton’s steering wheel to an extra brake pedal hidden in the cockpit, these are the cars that kept the rule makers busy.',
+    imageUrl: 'https://cdn.racingnews365.com/Villeneuve-2006-France.jpg?v=1797937857&width=1200&height=630&quality=75&crop=3500%2C1838%2C0%2C247',
+    imageCredit: 'Villeneuve 2006 France'
   },
   {
     id: 'a102',
     series: 'f1',
-    headline: 'Max Verstappen and Lewis Hamilton feature in five best 2026 F1 victories',
+    headline: 'Franco Colapinto sets clear 2027 target as weakness identified',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/max-verstappen-and-lewis-hamilton-feature-in-five-best-2026-f1-victories',
-    publishedAt: '2026-12-25T15:00:00.000Z',
-    excerpt: 'The 2026 F1 season featured some stunning performances, but here are five which stood out for RacingNews365.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/exclusive-max-ham.png?v=1798109201&width=1200&height=630&quality=75&crop=1920%2C1008%2C0%2C36',
-    imageCredit: 'Exclusive max ham'
+    url: 'https://racingnews365.com/franco-colapinto-sets-clear-2027-target-as-weakness-identified',
+    publishedAt: '2026-12-26T14:00:00.000Z',
+    excerpt: 'Franco Colapinto earned himself a contract extension for the 2027 season, and he has identified one key area he wants to improve.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Colapinto/XPB_1440191_HiRes.jpg?v=1790827511&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
+    imageCredit: 'Colapinto Malaysia'
   },
   {
     id: 'a103',
     series: 'f1',
-    headline: 'Haas live up to underdog status but driver debacle overshadows gains',
+    headline: 'Huge Alpine change transforms F1 fortunes but recovery work remains',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/haas-live-up-to-underdog-status-but-driver-debacle-overshadows-gains',
-    publishedAt: '2026-12-25T14:00:00.000Z',
-    excerpt: 'Haas endured a mixed 2026 which ended with an impressive result in the constructors\' standings, although the dramatic of Esteban Ocon grabbed major headlines.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Bearman/Bearman-Mexico.jpg?v=1793862851&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
-    imageCredit: 'Bearman Mexico'
+    url: 'https://racingnews365.com/huge-alpine-change-transforms-f1-fortunes-but-recovery-work-remains',
+    publishedAt: '2026-12-26T13:00:00.000Z',
+    excerpt: 'Alpine returned to form in F1 this year after a dreadful 2025. However, there is still considerable work to do as it fights its way back to the top of the midfield and beyond.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Gasly/Gasly-Colapinto-Alpine.jpg?v=1798111980&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
+    imageCredit: 'Gasly Colapinto Alpine'
   },
   {
     id: 'a104',
     series: 'f1',
-    headline: 'Top 10 F1 drivers of 2026 - Part 2: Who tops the RacingNews365 list?',
+    headline: 'Toto Wolff reveals \'worrying trajectory\' for Mercedes despite F1 title triumphs',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/top-10-f1-drivers-of-2026-part-2',
-    publishedAt: '2026-12-25T13:00:00.000Z',
-    excerpt: 'The RacingNews365 writing team concludes its look at the top 10 drivers of 2026.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/2026-F1-drivers-end-of-year-group.jpg?v=1797869759&width=1200&height=630&quality=75&crop=5669%2C2976%2C0%2C401',
-    imageCredit: '2026 F1 drivers end of year group'
+    url: 'https://racingnews365.com/toto-wolff-reveals-worrying-trajectory-for-mercedes-despite-f1-title-triumphs',
+    publishedAt: '2026-12-26T12:00:00.000Z',
+    excerpt: 'There was one race late in the season that stood out as a high point for Mercedes. A one-off or more to come in 2027?',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Toto-Wolff_2026-11-08-191607_ficz.jpg?v=1794165370&width=1200&height=630&quality=75&crop=6000%2C3150%2C0%2C425',
+    imageCredit: 'Toto Wolff'
   }
 ];
 
