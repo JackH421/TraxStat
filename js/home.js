@@ -41,27 +41,38 @@ const HOMEPAGE_ARTICLES = [
   {
     id: 'a1',
     series: 'f1',
-    headline: 'Breaking: Red Bull confirm major contract extensions for two senior figures',
+    headline: 'Lance Stroll tops unwanted F1 standings after Aston Martin nightmare',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/breaking-red-bull-fends-off-rivals-with-major-contract-extensions',
-    publishedAt: '2026-12-28T20:07:00.000Z',
-    excerpt: 'Max Verstappen will continue to be supported by two key pillars within the Red Bull team in the coming years.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/SI202611280795.jpg?v=1795893476&width=1200&height=630&quality=75&crop=3840%2C2016%2C0%2C272',
-    imageCredit: 'Mekies Wache Qatar Q'
+    url: 'https://racingnews365.com/lance-stroll-tops-unwanted-f1-standings-after-aston-martin-nightmare',
+    publishedAt: '2026-12-29T19:00:00.000Z',
+    excerpt: 'Lance Stroll suffered more DNFs than any other driver during the 2026 F1 season, whilst world champion Kimi Antonelli enjoyed a remarkable campaign.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Stroll/XPB_1402802_HiRes.jpg?v=1797235522&width=1200&height=630&quality=75&crop=5181%2C2720%2C0%2C96',
+    imageCredit: 'Stroll Japan'
   },
   {
     id: 'a2',
     series: 'f1',
-    headline: 'Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-28T17:00:05.000Z',
-    excerpt: 'Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole position.In a video posted by Red Bull, the pair looked back on their 2026 season together, taking turns…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10885330-b707-2.jpg',
-    imageCredit: ''
+    headline: 'New Ferrari team principal: Meet the candidates to replace Fred Vasseur',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/new-ferrari-team-principal-meet-the-candidates-to-replace-fred-vasseur',
+    publishedAt: '2026-12-29T15:20:00.000Z',
+    excerpt: 'Six names have emerged as candidates to replace Fred Vasseur as Ferrari\'s team principal, but who are they?',
+    imageUrl: 'https://cdn.racingnews365.com/2026/nick-thumbnail.png?v=1798544278&width=1200&height=630&quality=75&crop=1920%2C1008%2C0%2C36',
+    imageCredit: 'Nick thumbnail'
   },
   {
     id: 'a3',
+    series: 'f1',
+    headline: 'How Max Verstappen’s Instagram DM - almost mistaken for spam - sparked his sim racing wheel deal',
+    source: 'Motorsport.com',
+    url: 'https://www.motorsport.com/culture/news/how-max-verstappens-cold-instagram-dm-almost-mistaken-for-spam-sparked-his-sim-racing-wheel-deal/10885439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
+    publishedAt: '2026-12-29T17:00:03.000Z',
+    excerpt: 'Four-time Formula 1 world champion Max Verstappen does not wait for launch day when he spots sim-racing gear he wants.In an interview on Kireth’s YouTube channel topping 113,000 views, Ascher Racing founder Martin Ascher revealed that his partnership with Verstappen began with a…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YP748pB2/s6/max-verstappen-red-bull-racing-a10885439-b708-2.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a4',
     series: 'nascar',
     headline: 'Carl Edwards clears the air on NASCAR retirement',
     source: 'Racer',
@@ -72,29 +83,40 @@ const HOMEPAGE_ARTICLES = [
     imageCredit: ''
   },
   {
-    id: 'a4',
-    series: 'f1',
-    headline: 'Red Bull secures futures of two more crucial F1 figures after Max Verstappen and Laurent Mekies',
-    source: 'Crash.net',
-    url: 'https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and',
-    publishedAt: '2026-12-28T21:55:11.000Z',
-    excerpt: 'Red Bull has tied down the futures of two of its key F1 figures.',
-    imageUrl: 'https://www.crash.net/sites/default/files/2026-12/xpb_1459300_hires.jpg?width=1600&aspect_ratio=16:9',
-    imageCredit: ''
-  },
-  {
     id: 'a5',
     series: 'nascar',
-    headline: 'Pro skater Zion Wright tries his hand as a NASCAR Jackman - and 48 million people watched',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/culture/news/pro-skater-zion-wright-tries-his-hand-as-a-nascar-jackman-and-48-million-people-watched/10884601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-28T00:25:36.000Z',
-    excerpt: 'Getting airborne on a skateboard is second nature to Zion Wright. Hoisting a 3,400-pound stock car in one shove proved far tougher.In a 39-second Red Bull USA YouTube Short, the Tokyo 2020 Olympic skateboarder traded his deck for pit gloves beside Trackhouse Racing’s No. 97 Red…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YW7zv9kY/s6/harrison-burton-joe-gibbs-raci-a10884601-b708-2.jpg',
+    headline: 'RACER\'s Top 5 moments of 2026: NASCAR edition',
+    source: 'Racer',
+    url: 'https://racer.com/2026/12/29/racer-s-top-5-moments-of-2026-nascar-edition',
+    publishedAt: '2026-12-29T14:51:05.000Z',
+    excerpt: 'We asked our contributors to come up with their top five moments of the year from their respective championships, using any criteria they liked: on-track action, off-track intrigue, or simply moments that resonated with them on a personal level. Today’s installment comes from…',
+    imageUrl: '',
     imageCredit: ''
   },
   {
     id: 'a6',
+    series: 'nascar',
+    headline: 'Everything you need to know about the JGR v. Spire, Gabehart lawsuit',
+    source: 'Motorsport.com NASCAR',
+    url: 'https://www.motorsport.com/nascar-cup/news/everything-you-need-to-know-about-the-jgr-v-spire-chris-gabehart-lawsuit/10885358/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-NASCAR-CUP&utm_term=News&utm_content=www',
+    publishedAt: '2026-12-28T22:36:25.000Z',
+    excerpt: 'Joe Gibbs Racing is seeking nearly $150 million from former competition director Chris Gabehart and Spire Motorsports, accusing Gabehart of taking trade secrets to Spire when he left to become its chief motorsports officer.Gabehart and Spire deny it and have countersued.…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/0kZX4aV6/s6/omnibus.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a7',
+    series: 'indycar',
+    headline: 'Will Power replaces Mathieu Jaminet at 13 Autosport for 2027 Rolex 24 At Daytona',
+    source: 'Motorsport.com',
+    url: 'https://www.motorsport.com/imsa/news/will-power-replaces-mathieu-jaminet-at-13-autosport-for-2027-rolex-24-at-daytona/10885463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
+    publishedAt: '2026-12-29T14:27:52.000Z',
+    excerpt: 'Two-time NTT IndyCar Series champion and Indianapolis 500 winner Will Power will make his second consecutive Rolex 24 at Daytona start in 2027, joining 13 Autosport’s #13 Corvette Z06 GT3.R in Grand Touring Daytona (GTD). The Australian completes a lineup that also features Orey…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6grQbBmY/s6/will-power-chevrolet-detroit-g.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a8',
     series: 'wec',
     headline: 'McCumbee McAleer Signs MacFarlane to Multi-Year Deal',
     source: 'Sportscar365',
@@ -102,28 +124,6 @@ const HOMEPAGE_ARTICLES = [
     publishedAt: '2026-12-28T20:17:19.000Z',
     excerpt: 'Eighteen-year-old third-generation driver signs long-term deal with McCumbee McAleer Racing...',
     imageUrl: 'https://sportscar365.com/wp-content/uploads/2026/12/SRO_Barber_HP260925__P1_7407-copy.jpg',
-    imageCredit: ''
-  },
-  {
-    id: 'a7',
-    series: 'motogp',
-    headline: 'Beating Marquez and Rossi: Retired MotoGP star reflects on his race wins',
-    source: 'Crash.net',
-    url: 'https://www.crash.net/motogp/feature/1112402/1/beating-marquez-and-rossi-retired-motogp-star-reflects-his-race-wins',
-    publishedAt: '2026-12-28T13:00:00.000Z',
-    excerpt: 'Alex Rins reflects on his six career MotoGP victories',
-    imageUrl: 'https://www.crash.net/sites/default/files/2026-12/gng_819637_hires.jpg?width=1600&aspect_ratio=16:9',
-    imageCredit: ''
-  },
-  {
-    id: 'a8',
-    series: 'other',
-    headline: 'Red Bull tie down key technical pair Wache, Hodgkinson with long-term deals',
-    source: 'Racer',
-    url: 'https://racer.com/2026/12/28/red-bull-tie-down-key-technical-pair-wache-hodgkinson-with-long-term-deals',
-    publishedAt: '2026-12-28T21:32:59.000Z',
-    excerpt: 'Red Bull has announced new long-term contracts for its two technical leads Pierre Wache and Ben Hodgkinson following a strong end to 2026.',
-    imageUrl: '',
     imageCredit: ''
   }
 ];
@@ -137,46 +137,46 @@ const HOMEPAGE_ALTERNATES = [
   {
     id: 'a101',
     series: 'f1',
-    headline: 'Ferrari explain decision to let Fred Vasseur resign as Oscar Piastri tipped for surprise team change - RacingNews365 Review',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/ferrari-explain-decision-to-let-fred-vasseur-resign-as-oscar-piastri-tipped-for-surprise-team-change---racingnews365-review',
-    publishedAt: '2026-12-28T21:00:00.000Z',
-    excerpt: 'Check out the biggest stories from Monday, December 28th, with the RacingNews365 Review.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/XPB_1459787_HiRes.jpg?v=1798475483&width=1200&height=630&quality=75&crop=5775%2C3032%2C0%2C409',
-    imageCredit: 'XPB 1459787 Hi Res'
+    headline: 'Ferrari hold talks with Horner and other candidates',
+    source: 'Sky Sports F1',
+    url: 'https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates',
+    publishedAt: '2026-12-29T17:42:00.000Z',
+    excerpt: 'Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, Sky Sports News understands.',
+    imageUrl: 'https://e0.365dm.com/26/12/1600x900/skysports-christian-horner_7443817.jpg?20261229182037&outputformat=webp',
+    imageCredit: ''
   },
   {
     id: 'a102',
     series: 'f1',
-    headline: 'Oscar Piastri offers fascinating insight into fighting 2026 F1 slump',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/oscar-piastri-offers-fascinating-insight-into-fighting-2026-f1-slump',
-    publishedAt: '2026-12-28T19:00:00.000Z',
-    excerpt: 'It was a tough 2026 season for Oscar Piastri, but the green shoots of recovery were sprouting by the end of the campaign.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Piastri/XPB_1458903_HiRes.jpg?v=1796395430&width=1200&height=630&quality=75&crop=6000%2C3150%2C0%2C110',
-    imageCredit: 'Piastri Abu Dhabi'
+    headline: '"Then I\'m like the Pogacar of F1" – Verstappen jokes about yo-yo racing in 2026',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2026-12-29T15:34:20.000Z',
+    excerpt: 'Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game.Pierre Gasly described the night race on the Strip as a Tour de France stage, with the…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg',
+    imageCredit: ''
   },
   {
     id: 'a103',
-    series: 'f1',
-    headline: 'Arvid Lindblad points to \'unfair\' question that plagued Liam Lawson',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/arvid-lindblad-points-to-unfair-question-that-plagued-liam-lawson',
-    publishedAt: '2026-12-28T18:10:00.000Z',
-    excerpt: 'Arvid Lindblad was paired with Liam Lawson for his rookie season in 2026 at Racing Bulls.',
-    imageUrl: 'https://cdn.racingnews365.com/XPB_1458058_HiRes.jpg?v=1798451960&width=1200&height=630&quality=75&crop=5327%2C2797%2C0%2C377',
-    imageCredit: 'XPB 1458058 Hi Res'
+    series: 'other',
+    headline: 'Fans finally repaid from $3million pool over F1\'s 2023 Las Vegas practice debacle',
+    source: 'The Race',
+    url: 'https://www.the-race.com/business/fans-finally-repaid-from-3million-pool-over-f1s-2023-las-vegas-practice-debacle/',
+    publishedAt: '2026-12-29T17:21:13.000Z',
+    excerpt: '2023 ticket holders get payout from $3m pool after loose manhole cover caused FP1 to be cancelled and led fans to miss FP2',
+    imageUrl: 'https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/12/XPB_1253483_HiRes.jpg',
+    imageCredit: ''
   },
   {
     id: 'a104',
     series: 'f1',
-    headline: 'F1 used as a surprising basis for new Harry Potter TV series',
+    headline: 'Liam Lawson takes firm stance over \'emotional battles\' in F1',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/f1-used-as-a-surprising-basis-for-new-harry-potter-tv-series',
-    publishedAt: '2026-12-28T17:20:00.000Z',
-    excerpt: 'A surprising link between Harry Potter and F1 has now emerged...',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Abu-Dhabi-start.jpg?v=1797074536&width=1200&height=630&quality=75&crop=5675%2C2979%2C0%2C402',
-    imageCredit: 'Abu Dhabi start'
+    url: 'https://racingnews365.com/liam-lawson-takes-firm-stance-over-emotional-battles-in-f1',
+    publishedAt: '2026-12-29T18:05:00.000Z',
+    excerpt: 'Liam Lawson maintains he tries to race all his F1 rivals the same way, regardless of previous tensions with certain drivers.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Lawson/XPB_1459461_HiRes.jpg?v=1796489749&width=1200&height=630&quality=75&crop=5535%2C2906%2C0%2C392',
+    imageCredit: 'XPB 1459461 Hi Res'
   }
 ];
 
