@@ -41,38 +41,60 @@ const HOMEPAGE_ARTICLES = [
   {
     id: 'a1',
     series: 'f1',
-    headline: 'Max Verstappen reveals factors that saved him from F1 retirement in 2026',
+    headline: 'Max Verstappen crushes Hamilton and Antonelli in \'best victory\' decision',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/max-verstappen-reveals-factors-that-saved-him-from-f1-retirement-in-2026',
-    publishedAt: '2026-12-31T17:15:00.000Z',
-    excerpt: 'At the start of the season, Max Verstappen had lost his motivation to race in F1, but there were some elements that got him through the tough period.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Verstappen/GT3/SI202605150224.jpg?v=1778855703&width=1200&height=630&quality=75&crop=3840%2C2016%2C0%2C272',
-    imageCredit: 'Verstappen GT3 Nordschleife 24h'
+    url: 'https://racingnews365.com/max-verstappen-crushes-hamilton-and-antonelli-in-best-victory-decision',
+    publishedAt: '2027-01-01T08:00:00.000Z',
+    excerpt: 'Max Verstappen claimed five wins in 2026, yet two of them were still ranked in the top two for best victories across the season.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Verstappen/HY3SPNbXQAAaATt.jpeg?v=1796569118&width=1200&height=630&quality=75&crop=2048%2C1075%2C0%2C145',
+    imageCredit: 'Verstappen win Abu Dhabi'
   },
   {
     id: 'a2',
     series: 'f1',
-    headline: 'How Red Bull made major strides with its F1 engine without ADUO upgrades',
-    source: 'Autosport',
-    url: 'https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
-    publishedAt: '2026-12-31T12:00:03.000Z',
-    excerpt: 'There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/Y9lLDxL2/s6/max-verstappen-red-bull-racing-4.jpg',
+    headline: 'Gabriel Bortoleto: Audi\'s debut F1 season was "better than what everyone expected"',
+    source: 'Motorsport.com',
+    url: 'https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
+    publishedAt: '2027-01-01T18:37:09.000Z',
+    excerpt: 'Gabriel Bortoleto believes Audi\'s first season in Formula 1 was "better than what everyone expected", pointing out that the team could easily have found itself struggling at the back of the grid alongside Aston Martin and Cadillac.The German marque made its F1 debut last year…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg',
     imageCredit: ''
   },
   {
     id: 'a3',
     series: 'f1',
-    headline: 'How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-31T12:00:03.000Z',
-    excerpt: 'There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg',
+    headline: 'FIA: 2027 F1 tweaks will make "noticeable difference"',
+    source: 'Autosport',
+    url: 'https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
+    publishedAt: '2027-01-01T16:59:22.000Z',
+    excerpt: 'Formula 1\'s powertrain tweaks for 2027 will make a "noticeable difference" based on early driver feedback, says the FIA\'s single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter with the updated regulations.The dominance of battery charge in…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg',
     imageCredit: ''
   },
   {
     id: 'a4',
+    series: 'nascar',
+    headline: 'Herbst looks to hit the ground running in fresh start with Legacy Motor Club',
+    source: 'Racer',
+    url: 'https://racer.com/2027/01/01/herbst-looks-to-hit-the-ground-running-in-fresh-start-with-legacy-motor-club',
+    publishedAt: '2027-01-01T15:47:21.000Z',
+    excerpt: 'Riley Herbst will climb into the No. 84 Monster Energy Toyota for Legacy Motor Club in the 2027 NASCAR Cup Series. After spending his first two full-time Cup seasons with 23XI Racing, the Las Vegas native will team up with Erik Jones and Josh Berry at Legacy Motor Club in...',
+    imageUrl: '',
+    imageCredit: ''
+  },
+  {
+    id: 'a5',
+    series: 'nascar',
+    headline: 'NASCAR 2026 superlatives: From best race to best radio rant',
+    source: 'Motorsport.com NASCAR',
+    url: 'https://www.motorsport.com/nascar-cup/news/nascar-2026-superlatives-from-best-race-to-best-radio-rant/10885806/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-NASCAR-CUP&utm_term=News&utm_content=www',
+    publishedAt: '2026-12-31T23:33:51.000Z',
+    excerpt: 'Compared to last December, time has practically stood still for three weeks to close out 2026.Think about it: Last year ended with a whirlwind month in which the NASCAR antitrust trial with 23XI Racing and Front Row Motorsports was a 24/7 affair for two consecutive weeks, which…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/6VyK9xGY/s6/kyle-larson-hendrick-motorspor.jpg',
+    imageCredit: ''
+  },
+  {
+    id: 'a6',
     series: 'nascar',
     headline: 'Best/Worst: Jeff Gordon',
     source: 'Racer',
@@ -83,48 +105,26 @@ const HOMEPAGE_ARTICLES = [
     imageCredit: ''
   },
   {
-    id: 'a5',
-    series: 'nascar',
-    headline: 'Rolex 24 at Daytona sells out infield tickets for first time ever',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/imsa/news/rolex-24-at-daytona-sells-out-infield-admission-tickets-for-first-time-ever-/10885656/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-30T19:30:55.000Z',
-    excerpt: 'The 65th edition of the Rolex 24 Hours at Daytona will feature four-time Formula 1 World Champion Max Verstappen among a star-studded field, and many are crediting him as a driving force behind the race\'s first-ever sellout of infield admission tickets.The Rolex 24 is the most…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YXypvGd6/s6/john-potter-spencer-pumpelly-n.jpg',
-    imageCredit: ''
-  },
-  {
-    id: 'a6',
-    series: 'nascar',
-    headline: 'Daytona confirms infield sellout for Rolex 24',
-    source: 'Racer',
-    url: 'https://racer.com/2026/12/30/daytona-confirms-infield-sellout-for-rolex-24',
-    publishedAt: '2026-12-30T19:42:38.000Z',
-    excerpt: 'Daytona International Speedway has announced that traditional infield-access admission for the Rolex 24 At Daytona has sold out, a first in the event’s 65-year history.',
-    imageUrl: '',
-    imageCredit: ''
-  },
-  {
     id: 'a7',
-    series: 'motogp',
-    headline: '2027 MotoGP grid features 13 world champions and 24 titles',
-    source: 'Motorsport.com',
-    url: 'https://www.motorsport.com/motogp/news/2027-motogp-grid-features-13-world-champions-and-24-titles/10884834/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
-    publishedAt: '2026-12-31T15:00:02.000Z',
-    excerpt: 'The 22 riders expected to make up the 2027 MotoGP grid currently boast a combined total of 24 world championships, but only five of those have come in the premier class.In 2026, the full-time riders had accumulated 32 world titles between them, including 12 in the premier…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YK13A5D0/s6/los-pilotos-de-motogp-posan-pa.jpg',
+    series: 'other',
+    headline: 'Toyota taking two paths to victory at Dakar',
+    source: 'Racer',
+    url: 'https://racer.com/2026/12/31/toyota-taking-two-paths-to-victory-at-dakar',
+    publishedAt: '2027-01-01T14:00:19.000Z',
+    excerpt: 'Gazoo Racing Toyota will contest two demanding categories at the 2027 Dakar Rally, combining its innovative technology and a one-team approach for the 49th edition of the legendary event.',
+    imageUrl: '',
     imageCredit: ''
   },
   {
     id: 'a8',
-    series: 'other',
-    headline: 'Cars for stars: Race of Champions’ chariots of the gods',
-    source: 'Racer',
-    url: 'https://racer.com/2026/12/31/cars-for-stars-race-of-champions-chariots-of-the-gods',
-    publishedAt: '2026-12-31T14:05:07.000Z',
-    excerpt: 'The Race of Champions has featured a vast variety of cars over the years, with the 2027 edition set to feature five different vehicles – three returning from previous editions, one entirely new, and one kind of new.',
-    imageUrl: '',
-    imageCredit: ''
+    series: 'motogp',
+    headline: 'Why \'ridiculous\' Marc Marquez is the greatest MotoGP rider of all-time',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/why-ridiculous-marc-marquez-is-the-greatest-motogp-rider-of-all-time',
+    publishedAt: '2027-01-01T15:00:00.000Z',
+    excerpt: 'Marc Marquez’s shock retirement has sent shockwaves through the MotoGP world – but just how big a loss is it for the sport?',
+    imageUrl: 'https://cdn.racingnews365.com/2026/hodgson-1.png?v=1798714082&width=1200&height=630&quality=75&crop=1920%2C1008%2C0%2C36',
+    imageCredit: 'Hodgson 1'
   }
 ];
 
@@ -137,46 +137,46 @@ const HOMEPAGE_ALTERNATES = [
   {
     id: 'a101',
     series: 'f1',
-    headline: '"We are against time": Why Cadillac had to stop thinking long term',
-    source: 'Autosport',
-    url: 'https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk',
-    publishedAt: '2026-12-31T16:30:04.000Z',
-    excerpt: 'Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is in the process of building a huge new factory in Fishers, a suburb of…',
-    imageUrl: 'https://cdn-1.motorsport.com/images/amp/YXyp3RR6/s6/sergio-perez-cadillac-racing-2.jpg',
-    imageCredit: ''
+    headline: 'Liam Lawson signals future F1 plans: \'It is the natural progression\'',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/liam-lawson-signals-future-f1-plans-it-is-the-natural-progression',
+    publishedAt: '2027-01-01T17:00:00.000Z',
+    excerpt: 'Liam Lawson did enough to keep his Racing Bulls seat in 2026, but remaining with Red Bull\'s second team looks unlikely for 2028.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/Lawson/XPB_1420258_HiRes.jpg?v=1782582897&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369',
+    imageCredit: 'XPB 1420258 Hi Res'
   },
   {
     id: 'a102',
     series: 'f1',
-    headline: 'Lando Norris awarded MBE in King\'s New Year Honours',
-    source: 'The Race',
-    url: 'https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/',
-    publishedAt: '2026-12-31T15:14:33.000Z',
-    excerpt: 'Lando Norris receives an MBE in the King\'s New Year Honours, joining an illustrious list of F1 drivers recognised.',
-    imageUrl: 'https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/12/XPB_1392331_HiRes.jpg',
-    imageCredit: ''
+    headline: '10 small moments that changed the course of F1 history',
+    source: 'RacingNews365',
+    url: 'https://racingnews365.com/10-small-moments-that-changed-the-course-of-f1-history',
+    publishedAt: '2027-01-01T16:00:00.000Z',
+    excerpt: 'A closed pit lane, a medical check and a patch of gravel all had extraordinary consequences for some of F1’s biggest names.',
+    imageUrl: 'https://cdn.racingnews365.com/Button-Brawn.jpg?v=1797935388&width=1200&height=630&quality=75&crop=3543%2C1860%2C0%2C251',
+    imageCredit: 'Button Brawn'
   },
   {
     id: 'a103',
     series: 'f1',
-    headline: 'Carlos Sainz sets high Williams target after disappointing F1 campaign',
+    headline: 'Exclusive: Aston Martin make clear F1 prediction despite \'late\' admission',
     source: 'RacingNews365',
-    url: 'https://racingnews365.com/carlos-sainz-sets-high-williams-target-after-disappointing-f1-campaign',
-    publishedAt: '2026-12-31T19:00:00.000Z',
-    excerpt: 'Carlos Sainz is expecting Williams to take a big leap next year after enduring a backward step in 2026.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Sainz/XPB_1454344_HiRes.jpg?v=1795067137&width=1200&height=630&quality=75&crop=5320%2C2793%2C0%2C377',
-    imageCredit: 'Sainz Las Vegas'
+    url: 'https://racingnews365.com/exclusive-aston-martin-make-clear-f1-prediction-despite-late-admission',
+    publishedAt: '2027-01-01T14:00:00.000Z',
+    excerpt: 'In the latest instalment of RacingNews365\'s exclusive interview with Pedro de la Rosa, the Aston Martin ambassador explains why there is considerable cause for optimism at Silverstone heading into 2027.',
+    imageUrl: 'https://cdn.racingnews365.com/2026/da-costa-exclusive.png?v=1798711083&width=1200&height=630&quality=75&crop=1920%2C1008%2C0%2C36',
+    imageCredit: 'Da costa exclusive'
   },
   {
     id: 'a104',
     series: 'f1',
-    headline: 'Exclusive: Liam Lawson reveals \'really powerful\' structure that erased F1 stress',
-    source: 'RacingNews365',
-    url: 'https://racingnews365.com/exclusive-liam-lawson-reveals-really-powerful-structure-that-erased-f1-stress',
-    publishedAt: '2026-12-31T18:10:00.000Z',
-    excerpt: 'Changes behind the scenes played a pivotal role in Liam Lawson\'s stellar 2026 campaign.',
-    imageUrl: 'https://cdn.racingnews365.com/2026/Lawson/Liam-Lawson.jpg?v=1796999399&width=1200&height=630&quality=75&crop=5220%2C2741%2C0%2C369',
-    imageCredit: 'Liam Lawson'
+    headline: 'F1 2027 regulations: The key rule changes explained',
+    source: 'Motorsport.com',
+    url: 'https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www',
+    publishedAt: '2027-01-01T14:52:08.000Z',
+    excerpt: 'Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas.The sporting and technical regulations are primarily affected. But there are also some new rules away from the racetrack.The F1…',
+    imageUrl: 'https://cdn-1.motorsport.com/images/amp/2GdKkxOY/s6/george-russell-mercedes.jpg',
+    imageCredit: ''
   }
 ];
 
